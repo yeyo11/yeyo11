@@ -17,5 +17,5 @@ I write each one up the day it ships, with the commands and the numbers.
 - Newsletter, an email when something ships: [subscribe](https://josegarrido.dev/en/?utm_source=github&utm_medium=referral&utm_campaign=profile-readme#nl-band)
 - Bluesky: [@yeyo11.bsky.social](https://bsky.app/profile/yeyo11.bsky.social)
 - Mastodon: [@yeyo11@mastodon.social](https://mastodon.social/@yeyo11)
-- LinkedIn: [José Antonio Garrido](https://www.linkedin.com/in/jagg97)
+- LinkedIn: [José Antonio Garrido](https://www.linkedin.com/in/josegarridodev/)
 - Support the projects: [GitHub Sponsors](https://github.com/sponsors/yeyo11)
